@@ -281,3 +281,10 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 520px; font-si
 .choice:hover { background: #fff; color: var(--navy); }
 .remember { margin-top: 22px; color: #9fb0cc; font-size: .92rem; }
 @media (max-width: 440px) { .choices { grid-template-columns: 1fr; } }
+
+/* Promo video */
+.promo { padding-bottom: 72px; }
+.promo-frame { margin: 0; max-width: 960px; }
+.promo-frame video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--navy); border-radius: var(--radius-m); box-shadow: 0 24px 48px -24px rgba(20,32,58,.55); }
+.promo-frame figcaption { margin-top: 10px; font-size: .92rem; color: var(--muted); }
+.promo + span + section { padding-top: 24px; }
