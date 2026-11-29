@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live demo | Lean CMMS</title>
+<meta name="description" content="Try Lean CMMS in your browser with sample data.">
+<meta name="theme-color" content="#14203a">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="ar" href="../ar/demo.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/demo.css">
+<script src="../assets/lang.js" defer></script>
+<script src="../assets/demo.js" defer></script>
+</head>
+<body class="demo">
+<a class="skip" href="#view">Skip to the demo</a>
+<header class="demo-top">
+  <a class="brand" href="index.html" aria-label="Lean CMMS, back to the website"><img src="../assets/logo.svg" alt="" width="28" height="28"> <span dir="ltr">Lean CMMS</span></a>
+  <span class="demo-badge">Demo with sample data</span>
+  <span class="spacer"></span>
+  <label for="as-user">Signed in as</label>
+  <select id="as-user"></select>
+  <button type="button" class="tbtn" data-act="reset">Reset demo</button>
+  <a class="tbtn" href="../ar/demo.html" data-set-lang="ar" lang="ar" hreflang="ar">العربية</a>
+  <a class="tbtn" href="index.html#contact">Book a meeting</a>
+</header>
+<div class="shell">
+  <nav class="side" aria-label="Demo modules"><ul id="side-list"></ul></nav>
+  <main id="view" tabindex="-1"><noscript><p>The live demo requires JavaScript. Please enable it in your browser settings.</p></noscript></main>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
