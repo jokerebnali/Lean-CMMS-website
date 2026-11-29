@@ -1,4 +1,4 @@
-/* Remembers the visitor's language choice. Works without storage too. */
+/* Language links and the mobile menu. */
 (function () {
   var KEY = "lean-cmms-lang";
   function save(l) { try { localStorage.setItem(KEY, l); } catch (e) {} }
@@ -8,19 +8,6 @@
     if (a) save(a.getAttribute("data-set-lang"));
   });
   var root = document.documentElement;
-  if (root.hasAttribute("data-chooser")) {
-    var stored = load();
-    var params = new URLSearchParams(location.search);
-    var hashLang = /-(ar|en)$/.exec(location.hash);
-    if (!params.has("choose")) {
-      // Old links such as /#problem-en open the matching language directly.
-      if (hashLang) location.replace(hashLang[1] + "/index.html" + location.hash);
-      else if (stored === "ar" || stored === "en") location.replace(stored + "/index.html");
-    }
-  } else {
-    // A visitor landing directly on a language page keeps that language next time.
-    if (!load()) save(root.lang === "ar" ? "ar" : "en");
-  }
   // Mobile menu
   var btn = document.querySelector(".menu-btn");
   var nav = document.getElementById("site-nav");

@@ -17,21 +17,22 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 <script src="../assets/lang.js" defer></script>
+<script src="../assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-head">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Lean CMMS, back to top"><img src="../assets/logo.svg" alt="" width="30" height="30"> Lean CMMS</a>
+    <a class="brand" href="#top" aria-label="Lean CMMS, back to top"><img src="../assets/logo.svg" alt="" width="30" height="30"> <span dir="ltr">Lean CMMS</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="nav" aria-label="Main">
-      <a href="#video">Video</a>
-      <a href="#problem">Why Lean CMMS</a>
+      <a href="#tour">Product tour</a>
       <a href="#modules">Modules</a>
+      <a href="#video">Video</a>
       <a href="demo.html">Live demo</a>
-      <a href="#permissions">Permissions</a>
       <a href="#licensing">Licensing</a>
+      <a href="#faq">Questions</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="head-actions">
@@ -44,40 +45,30 @@
 <main id="main">
   <span id="top-en"></span>
   <section class="hero" id="top" aria-labelledby="hero-title">
-    <div class="wrap">
+    <div class="wrap hero-grid">
       <div>
-        <h1 id="hero-title">Every asset, every work order and every spare part in one maintenance system</h1>
-        <p class="lead">Lean CMMS gives maintenance departments a single record for their equipment, a preventive maintenance plan that runs itself, and reports that management can act on. The full interface is available in Arabic and in English.</p>
+        <h1 id="hero-title">Every asset, work order and spare part in one maintenance system</h1>
+        <p class="lead">Lean CMMS gives maintenance departments one reliable record for their equipment, a preventive plan that schedules itself, and reports that management can act on, in Arabic and in English.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="demo.html">Try the live demo</a>
-          <a class="btn btn-ghost" href="#contact">Book a presentation</a>
+          <a class="btn btn-ghost" href="#video">Watch the 1-minute video</a>
         </div>
-        <ul class="facts" aria-label="Key facts">
-          <li>Arabic and English</li>
-          <li>Windows, web and mobile</li>
-          <li>Works on your own server</li>
-          <li>Permissions down to each action</li>
-        </ul>
       </div>
-
-      <div class="plate-stage">
-        <figure class="plate" aria-label="Example equipment record in Lean CMMS">
-          <span class="rv" aria-hidden="true"></span>
-          <div class="plate-head"><b>LEAN CMMS</b><span class="plate-tag">Asset record</span></div>
-          <dl>
-            <dt>Code</dt><dd class="code">P-101A</dd>
-            <dt>Equipment</dt><dd>Crude oil transfer pump</dd>
-            <dt>Location</dt><dd>Tank farm, Area 3</dd>
-            <dt>Department</dt><dd>Mechanical maintenance</dd>
-            <dt>PM interval</dt><dd>90 days or 1,500 running hours</dd>
-          </dl>
-          <div class="plate-foot">
-            <span class="status-run">In service</span>
-            <svg viewBox="0 0 21 21" aria-hidden="true" shape-rendering="crispEdges"><path fill="#1e2633" d="M0 0h7v7H0zM14 0h7v7h-7zM0 14h7v7H0z"/><path fill="#d6dce2" d="M1 1h5v5H1zM15 1h5v5h-5zM1 15h5v5H1z"/><path fill="#1e2633" d="M2 2h3v3H2zM16 2h3v3h-3zM2 16h3v3H2zM9 0h2v2H9zM8 3h1v2H8zM10 4h2v1h-2zM9 6h1v2H9zM8 9h3v1H8zM0 9h2v1H0zM3 8h2v2H3zM5 10h2v1H5zM12 8h1v3h-1zM14 9h2v1h-2zM17 8h1v2h-1zM19 9h2v2h-2zM8 12h2v2H8zM11 12h3v1h-3zM9 15h1v3H9zM11 15h2v2h-2zM14 14h2v2h-2zM17 12h2v2h-2zM16 17h3v1h-3zM19 15h2v1h-2zM12 18h2v3h-2zM8 19h2v2H8zM15 19h1v2h-1zM19 19h2v2h-2z"/></svg>
-          </div>
-          <figcaption class="wo-slip"><strong>WO-2026-0418, preventive</strong><span>Due in 3 days. Assigned to the mechanical team. Parts reserved.</span></figcaption>
+      <div class="hero-visual">
+        <figure class="frame">
+          <div class="frame-bar" aria-hidden="true"><span class="addr">lean-cmms / dashboard</span></div>
+          <img src="../assets/img/en-dashboard.webp" alt="Lean CMMS dashboard showing open work orders, overdue preventive work, safety-related reports and performance indicators" width="2000" height="1250" fetchpriority="high" decoding="async">
         </figure>
+        <figure class="phone" style="margin:0"><img src="../assets/img/en-mobile.webp" alt="Lean CMMS dashboard on a mobile phone" width="600" height="1298" loading="lazy" decoding="async"></figure>
       </div>
+    </div>
+    <div class="wrap">
+      <ul class="facts hero-facts">
+        <li><b>Arabic and English</b><span>The full interface in both languages, right to left and left to right.</span></li>
+        <li><b>Windows, web and Android</b><span>Desktop, browser and mobile from one system.</span></li>
+        <li><b>On your own server</b><span>Your data stays on your premises and works without internet.</span></li>
+        <li><b>Server-enforced permissions</b><span>Every screen and action is controlled per role and per user.</span></li>
+      </ul>
     </div>
   </section>
 
@@ -98,7 +89,6 @@
     </div>
   </section>
 
-  <span id="problem-en"></span>
   <section id="problem" aria-labelledby="problem-title">
     <div class="wrap">
       <div class="sec-head">
@@ -113,8 +103,72 @@
     </div>
   </section>
 
-  <span id="modules-en"></span>
-  <section class="alt" id="modules" aria-labelledby="modules-title">
+  <section class="alt" id="tour" aria-labelledby="tour-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="tour-title">A look at the screens your team will use</h2>
+        <p>These screens come from the live demo, which you can open and try yourself.</p>
+      </div>
+      <div class="tour-tabs" role="tablist" aria-label="Product screens" hidden>
+          <button type="button" role="tab" id="tab-dashboard" aria-controls="panel-dashboard" aria-selected="true">Dashboard</button>
+          <button type="button" role="tab" id="tab-workorders" aria-controls="panel-workorders" aria-selected="false" tabindex="-1">Work orders</button>
+          <button type="button" role="tab" id="tab-calendar" aria-controls="panel-calendar" aria-selected="false" tabindex="-1">PM calendar</button>
+          <button type="button" role="tab" id="tab-ticketform" aria-controls="panel-ticketform" aria-selected="false" tabindex="-1">Breakdown report</button>
+          <button type="button" role="tab" id="tab-analysis" aria-controls="panel-analysis" aria-selected="false" tabindex="-1">Breakdown analysis</button>
+          <button type="button" role="tab" id="tab-perms" aria-controls="panel-perms" aria-selected="false" tabindex="-1">Permissions</button>
+      </div>
+        <div class="tour-panel" id="panel-dashboard" role="tabpanel" aria-labelledby="tab-dashboard" tabindex="0">
+          <div>
+            <h3>What needs attention today</h3>
+            <p>Open work, overdue preventive tasks, safety-related reports and stock shortages on one screen, with the key indicators for the last 90 days.</p>
+            <ul><li>MTBF, MTTR, availability and PM compliance</li><li>Direct links to each item that needs action</li></ul>
+          </div>
+          <figure class="frame"><img src="../assets/img/en-dashboard.webp" alt="Dashboard: What needs attention today" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="tour-panel" id="panel-workorders" role="tabpanel" aria-labelledby="tab-workorders" tabindex="0">
+          <div>
+            <h3>Preventive and corrective work in one list</h3>
+            <p>Each work order is linked to its asset, its due date and the technician responsible, and its status can be updated from the list.</p>
+            <ul><li>Filter by type and status</li><li>Overdue work is flagged automatically</li></ul>
+          </div>
+          <figure class="frame"><img src="../assets/img/en-workorders.webp" alt="Work orders: Preventive and corrective work in one list" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="tour-panel" id="panel-calendar" role="tabpanel" aria-labelledby="tab-calendar" tabindex="0">
+          <div>
+            <h3>A monthly calendar of planned work</h3>
+            <p>Preventive work generated from the maintenance plans, coloured by status, so planners can balance the month at a glance.</p>
+            <ul><li>Reminders before each due date</li><li>Opens the work order in one click</li></ul>
+          </div>
+          <figure class="frame"><img src="../assets/img/en-calendar.webp" alt="PM calendar: A monthly calendar of planned work" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="tour-panel" id="panel-ticketform" role="tabpanel" aria-labelledby="tab-ticketform" tabindex="0">
+          <div>
+            <h3>Every field of a breakdown, from report to handover</h3>
+            <p>The report, its receipt and the repair are recorded in one form, including safety impact and priority.</p>
+            <ul><li>Priority of 25, 50, 75 or 100 percent</li><li>Response time calculated automatically</li></ul>
+          </div>
+          <figure class="frame"><img src="../assets/img/en-ticketform.webp" alt="Breakdown report: Every field of a breakdown, from report to handover" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="tour-panel" id="panel-analysis" role="tabpanel" aria-labelledby="tab-analysis" tabindex="0">
+          <div>
+            <h3>Where failures come from and how often</h3>
+            <p>Reports analysed by department, status, priority and technician, with the assets that fail repeatedly.</p>
+            <ul><li>Average response time</li><li>Share of reports affecting safety</li></ul>
+          </div>
+          <figure class="frame"><img src="../assets/img/en-analysis.webp" alt="Breakdown analysis: Where failures come from and how often" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="tour-panel" id="panel-perms" role="tabpanel" aria-labelledby="tab-perms" tabindex="0">
+          <div>
+            <h3>Permissions down to each action</h3>
+            <p>Roles for groups of users, with special grants for named users, all enforced by the server.</p>
+            <ul><li>View, add, edit and delete per module</li><li>Audit trail of every change</li></ul>
+          </div>
+          <figure class="frame"><img src="../assets/img/en-perms.webp" alt="Permissions: Permissions down to each action" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+        </div>
+    </div>
+  </section>
+
+  <section id="modules" aria-labelledby="modules-title">
     <div class="wrap">
       <div class="sec-head">
         <h2 id="modules-title">Built around the maintenance cycle</h2>
@@ -171,22 +225,7 @@
     </div>
   </section>
 
-  <section class="demo-band" id="demo" aria-labelledby="demo-title">
-    <div class="wrap">
-      <div>
-        <h2 id="demo-title">See it working before the meeting</h2>
-        <p>The live demo runs entirely in your browser with sample data from a fictional terminal. Nothing is sent anywhere, and you can reset it at any time.</p>
-        <ul>
-          <li>Register a breakdown and follow it to completion</li>
-          <li>Review the monthly preventive maintenance calendar</li>
-          <li>Switch between roles to see what each user is allowed to do</li>
-        </ul>
-      </div>
-      <a class="btn btn-safety" href="demo.html">Open the live demo</a>
-    </div>
-  </section>
-
-  <section id="permissions" aria-labelledby="perm-title">
+  <section class="alt" id="permissions" aria-labelledby="perm-title">
     <div class="wrap split">
       <div class="sec-head" style="margin-bottom:0">
         <h2 id="perm-title">Each user sees and does only what you allow</h2>
@@ -215,8 +254,7 @@
     </div>
   </section>
 
-  <span id="license-en"></span>
-  <section class="alt" id="licensing" aria-labelledby="lic-title">
+  <section id="licensing" aria-labelledby="lic-title">
     <div class="wrap">
       <div class="sec-head">
         <h2 id="lic-title">Licensing and updates</h2>
@@ -246,20 +284,38 @@
     </div>
   </section>
 
-  <section id="platforms" aria-labelledby="plat-title">
+  <section class="demo-band" id="demo" aria-labelledby="demo-title">
     <div class="wrap">
-      <div class="sec-head">
-        <h2 id="plat-title">One system on every device your team uses</h2>
+      <div>
+        <h2 id="demo-title">See it working before the meeting</h2>
+        <p>The live demo runs entirely in your browser with sample data from a fictional terminal. Nothing is sent anywhere, and you can reset it at any time.</p>
+        <ul>
+          <li>Register a breakdown and follow it to completion</li>
+          <li>Review the monthly preventive maintenance calendar</li>
+          <li>Switch between roles to see what each user is allowed to do</li>
+        </ul>
       </div>
-      <ul class="platforms">
-        <li><h3>Windows desktop</h3><p>Installed on the server and on office computers, with scheduled local backups.</p></li>
-        <li><h3>Web browser</h3><p>Other computers on the company network open the system in a browser without installation.</p></li>
-        <li><h3>Android mobile</h3><p>Technicians receive work orders, complete inspection rounds and scan asset tags, including offline.</p></li>
-      </ul>
+      <a class="btn btn-safety" href="demo.html">Open the live demo</a>
     </div>
   </section>
 
-  <span id="contact-en"></span>
+  <section class="alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">Questions buyers usually ask</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Does Lean CMMS need an internet connection?</summary><p>No. It runs on a server inside your network, and the licence is validated without internet access. A connection is needed only for optional email and WhatsApp alerts.</p></details>
+        <details><summary>Where is our data stored, and who owns it?</summary><p>Your data is stored in a database on your own server and remains your property. Scheduled backups can be kept locally or on an external drive.</p></details>
+        <details><summary>Can Arabic and English speakers use it together?</summary><p>Yes. Each user can switch the interface between Arabic and English at any time, and records entered in either language remain readable to everyone.</p></details>
+        <details><summary>Does it work for technicians in the field?</summary><p>Yes. The Android application lets technicians receive work orders, complete inspection rounds and open asset records from their QR tags, including while offline.</p></details>
+        <details><summary>Can it connect to our ERP system?</summary><p>Yes. Lean CMMS provides a documented REST API and outgoing notifications, so purchasing, cost and asset data can be exchanged with ERP and other systems.</p></details>
+        <details><summary>How are updates delivered?</summary><p>Updates arrive as small signed packages that the administrator applies from the Update Center, without reinstalling the system. Each update can be reversed.</p></details>
+        <details><summary>How is the price determined?</summary><p>The price depends on the modules your company needs and the number of active users. It is agreed after a presentation on data similar to yours.</p></details>
+      </div>
+    </div>
+  </section>
+
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap contact-grid">
       <div>
@@ -290,8 +346,22 @@
 
 <footer class="site-foot">
   <div class="wrap">
-    <span>Lean CMMS. Eng. Hassan Ali Hassan, Egypt.</span>
-    <span><a href="../ar/index.html" data-set-lang="ar" lang="ar" hreflang="ar">النسخة العربية</a> &nbsp; <a href="demo.html">Live demo</a></span>
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top"><img src="../assets/logo.svg" alt="" width="30" height="30"> <span dir="ltr">Lean CMMS</span></a>
+        <p>A maintenance and asset management system for industrial facilities, designed by a mechanical engineer working in industrial maintenance.</p>
+      </div>
+      <nav aria-labelledby="f-prod"><h2 id="f-prod">Product</h2><ul>
+        <li><a href="#tour">Product tour</a></li><li><a href="#modules">Modules</a></li><li><a href="demo.html">Live demo</a></li><li><a href="#licensing">Licensing</a></li><li><a href="#faq">Questions</a></li></ul></nav>
+      <div><h2>Contact</h2><ul>
+        <li><a href="https://wa.me/201012510062" rel="noopener" target="_blank">WhatsApp: <span dir="ltr">+20 101 251 0062</span></a></li>
+        <li><a href="mailto:hassan.ali.hassan1994@outlook.com">Email</a></li>
+        <li><a href="#contact">Book a meeting</a></li></ul></div>
+      <div><h2>Language</h2><ul>
+        <li><a href="../en/index.html" data-set-lang="en" lang="en" hreflang="en" aria-current="page">English</a></li>
+        <li><a href="../ar/index.html" data-set-lang="ar" lang="ar" hreflang="ar">العربية</a></li></ul></div>
+    </div>
+    <div class="foot-base"><span>Lean CMMS. Eng. Hassan Ali Hassan, Egypt.</span></div>
   </div>
 </footer>
 </body>

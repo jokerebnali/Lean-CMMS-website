@@ -182,3 +182,9 @@ legend { font-weight: 700; color: var(--navy); padding: 0 6px; }
   #view { padding: 16px; }
   .demo-top { position: static; }
 }
+
+.side-brand { display: flex; align-items: center; gap: 10px; margin: 4px 8px 18px; color: #fff; font-weight: 700; font-size: 1.05rem; }
+.side-brand img { width: 28px; height: 28px; }
+.attn a { color: var(--ink); text-decoration: none; font-weight: 500; }
+.attn a:hover { color: var(--blue-ink); text-decoration: underline; }
+@media (max-width: 860px) { .side-brand { display: none; } }

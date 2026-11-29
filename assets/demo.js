@@ -192,6 +192,10 @@
       return { id: r[0], code: r[1], name: r[2], acc: r[3], dept: r[4], loc: r[5], install: addDays(r[6]), lastPM: addDays(r[7]), nextPM: addDays(r[8]), tech: r[9], cond: r[10], life: r[11] };
     });
     var W = [
+      ["WO-2026-0396", "pm", "a1", { en: "Vibration measurement", ar: "قياس الاهتزازات" }, -20, "t1", "done"],
+      ["WO-2026-0397", "pm", "a5", { en: "Thermal imaging of cable terminations", ar: "تصوير حراري لأطراف الكابلات" }, -16, "t2", "done"],
+      ["WO-2026-0398", "pm", "a3", { en: "Compressor oil change", ar: "تغيير زيت الضاغط" }, -24, "t4", "done"],
+      ["WO-2026-0399", "pm", "a7", { en: "Full stroke test", ar: "اختبار الشوط الكامل" }, -13, "t3", "done"],
       ["WO-2026-0401", "pm", "a2", { en: "Quarterly inspection, mechanical seal and bearings", ar: "فحص ربع سنوي لموانع التسرب والرولمان" }, -5, "t4", "open"],
       ["WO-2026-0402", "pm", "a7", { en: "Actuator torque test and limit switch check", ar: "اختبار عزم المشغّل وفحص مفاتيح النهاية" }, 1, "t3", "open"],
       ["WO-2026-0403", "pm", "a3", { en: "Replace air filter and check drain valve", ar: "تغيير فلتر الهواء وفحص محبس التصريف" }, 3, "t4", "inprogress"],

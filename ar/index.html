@@ -18,6 +18,7 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 <script src="../assets/lang.js" defer></script>
+<script src="../assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a>
@@ -27,12 +28,11 @@
     <a class="brand" href="#top" aria-label="Lean CMMS، العودة إلى أعلى الصفحة"><img src="../assets/logo.svg" alt="" width="30" height="30"> <span dir="ltr">Lean CMMS</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">القائمة</button>
     <nav id="site-nav" class="nav" aria-label="القائمة الرئيسية">
-      <a href="#video">الفيديو</a>
-      <a href="#problem">لماذا Lean CMMS</a>
+      <a href="#tour">جولة في البرنامج</a>
       <a href="#modules">الوحدات</a>
       <a href="demo.html">العرض التجريبي</a>
-      <a href="#permissions">الصلاحيات</a>
       <a href="#licensing">الترخيص</a>
+      <a href="#faq">الأسئلة الشائعة</a>
       <a href="#contact">التواصل</a>
     </nav>
     <div class="head-actions">
@@ -45,61 +45,33 @@
 <main id="main">
   <span id="top-ar"></span>
   <section class="hero" id="top" aria-labelledby="hero-title">
-    <div class="wrap">
+    <div class="wrap hero-grid">
       <div>
         <h1 id="hero-title">كل معدة، وكل أمر عمل، وكل قطعة غيار، في نظام صيانة واحد</h1>
-        <p class="lead">يوفّر Lean CMMS لإدارات الصيانة سجلاً موحّداً للمعدات، وخطة صيانة وقائية تعمل تلقائياً، وتقارير تبني عليها الإدارة قراراتها. والواجهة متاحة بالكامل باللغتين العربية والإنجليزية.</p>
+        <p class="lead">يوفّر <span dir="ltr">Lean CMMS</span> لإدارات الصيانة سجلاً موثوقاً للمعدات، وخطة صيانة وقائية تُجدول نفسها، وتقارير تبني عليها الإدارة قراراتها، باللغتين العربية والإنجليزية.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="demo.html">جرّب العرض التجريبي</a>
           <a class="btn btn-ghost" href="#contact">احجز عرضاً تقديمياً</a>
         </div>
-        <ul class="facts" aria-label="معلومات أساسية">
-          <li>العربية والإنجليزية</li>
-          <li>ويندوز والمتصفح والهاتف المحمول</li>
-          <li>يعمل على خادم شركتك</li>
-          <li>صلاحيات حتى مستوى كل إجراء</li>
-        </ul>
       </div>
-
-      <div class="plate-stage">
-        <figure class="plate" aria-label="مثال على سجل معدة في Lean CMMS">
-          <span class="rv" aria-hidden="true"></span>
-          <div class="plate-head"><b dir="ltr">LEAN CMMS</b><span class="plate-tag">بطاقة أصل</span></div>
-          <dl>
-            <dt>الكود</dt><dd class="code">P-101A</dd>
-            <dt>المعدة</dt><dd>مضخة نقل الزيت الخام</dd>
-            <dt>الموقع</dt><dd>منطقة الخزانات، القطاع 3</dd>
-            <dt>القسم</dt><dd>الصيانة الميكانيكية</dd>
-            <dt>دورة الصيانة</dt><dd>كل 90 يوماً أو 1,500 ساعة تشغيل</dd>
-          </dl>
-          <div class="plate-foot">
-            <span class="status-run">في الخدمة</span>
-            <svg viewBox="0 0 21 21" aria-hidden="true" shape-rendering="crispEdges"><path fill="#1e2633" d="M0 0h7v7H0zM14 0h7v7h-7zM0 14h7v7H0z"/><path fill="#d6dce2" d="M1 1h5v5H1zM15 1h5v5h-5zM1 15h5v5H1z"/><path fill="#1e2633" d="M2 2h3v3H2zM16 2h3v3h-3zM2 16h3v3H2zM9 0h2v2H9zM8 3h1v2H8zM10 4h2v1h-2zM9 6h1v2H9zM8 9h3v1H8zM0 9h2v1H0zM3 8h2v2H3zM5 10h2v1H5zM12 8h1v3h-1zM14 9h2v1h-2zM17 8h1v2h-1zM19 9h2v2h-2zM8 12h2v2H8zM11 12h3v1h-3zM9 15h1v3H9zM11 15h2v2h-2zM14 14h2v2h-2zM17 12h2v2h-2zM16 17h3v1h-3zM19 15h2v1h-2zM12 18h2v3h-2zM8 19h2v2H8zM15 19h1v2h-1zM19 19h2v2h-2z"/></svg>
-          </div>
-          <figcaption class="wo-slip"><strong>أمر عمل وقائي <span dir="ltr">WO-2026-0418</span></strong><span>يستحق خلال 3 أيام. مُسند إلى فريق الميكانيكا، وقطع الغيار محجوزة.</span></figcaption>
+      <div class="hero-visual">
+        <figure class="frame">
+          <div class="frame-bar" aria-hidden="true"><span class="addr">lean-cmms / dashboard</span></div>
+          <img src="../assets/img/ar-dashboard.webp" alt="لوحة متابعة Lean CMMS تعرض أوامر العمل المفتوحة والأعمال الوقائية المتأخرة والبلاغات المؤثرة على الأمن الصناعي ومؤشرات الأداء" width="2000" height="1250" fetchpriority="high" decoding="async">
         </figure>
+        <figure class="phone" style="margin:0"><img src="../assets/img/ar-mobile.webp" alt="لوحة متابعة Lean CMMS على الهاتف المحمول" width="600" height="1298" loading="lazy" decoding="async"></figure>
       </div>
     </div>
-  </section>
-
-  <section class="promo" id="video" aria-labelledby="video-title">
     <div class="wrap">
-      <div class="sec-head">
-        <h2 id="video-title"><span dir="ltr">Lean CMMS</span> في دقيقة واحدة</h2>
-        <p>عرض موجز لما يغطيه النظام، من سجل الأصول حتى التقارير.</p>
-      </div>
-      <figure class="promo-frame">
-        <video controls preload="metadata" playsinline poster="../assets/video/lean-cmms-promo-ar-poster.jpg" width="1920" height="1080" aria-describedby="video-desc">
-          <source src="../assets/video/lean-cmms-promo-ar.mp4" type="video/mp4">
-          <track kind="captions" src="../assets/video/lean-cmms-promo-ar.vtt" srclang="ar" label="العربية">
-          <a href="../assets/video/lean-cmms-promo-ar.mp4">تنزيل الفيديو (MP4)</a>
-        </video>
-        <figcaption id="video-desc">تعليق صوتي باللغة العربية، مدته نحو دقيقة. الترجمة النصية متاحة من أدوات المشغّل.</figcaption>
-      </figure>
+      <ul class="facts hero-facts">
+        <li><b>العربية والإنجليزية</b><span>واجهة كاملة باللغتين، من اليمين إلى اليسار ومن اليسار إلى اليمين.</span></li>
+        <li><b>ويندوز والمتصفح وأندرويد</b><span>سطح المكتب والمتصفح والهاتف من نظام واحد.</span></li>
+        <li><b>على خادم شركتك</b><span>تبقى بياناتك داخل منشأتك، ويعمل النظام دون إنترنت.</span></li>
+        <li><b>صلاحيات يتحقق منها الخادم</b><span>كل شاشة وكل إجراء محكوم حسب الدور وحسب المستخدم.</span></li>
+      </ul>
     </div>
   </section>
 
-  <span id="problem-ar"></span>
   <section id="problem" aria-labelledby="problem-title">
     <div class="wrap">
       <div class="sec-head">
@@ -114,8 +86,72 @@
     </div>
   </section>
 
-  <span id="modules-ar"></span>
-  <section class="alt" id="modules" aria-labelledby="modules-title">
+  <section class="alt" id="tour" aria-labelledby="tour-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="tour-title">نظرة على الشاشات التي سيستخدمها فريقك</h2>
+        <p>هذه الشاشات مأخوذة من العرض التجريبي، ويمكنك فتحه وتجربته بنفسك.</p>
+      </div>
+      <div class="tour-tabs" role="tablist" aria-label="شاشات البرنامج" hidden>
+          <button type="button" role="tab" id="tab-dashboard" aria-controls="panel-dashboard" aria-selected="true">لوحة المتابعة</button>
+          <button type="button" role="tab" id="tab-workorders" aria-controls="panel-workorders" aria-selected="false" tabindex="-1">أوامر العمل</button>
+          <button type="button" role="tab" id="tab-calendar" aria-controls="panel-calendar" aria-selected="false" tabindex="-1">روزنامة الصيانة</button>
+          <button type="button" role="tab" id="tab-ticketform" aria-controls="panel-ticketform" aria-selected="false" tabindex="-1">بلاغ عطل</button>
+          <button type="button" role="tab" id="tab-analysis" aria-controls="panel-analysis" aria-selected="false" tabindex="-1">تحليل البلاغات</button>
+          <button type="button" role="tab" id="tab-perms" aria-controls="panel-perms" aria-selected="false" tabindex="-1">الصلاحيات</button>
+      </div>
+        <div class="tour-panel" id="panel-dashboard" role="tabpanel" aria-labelledby="tab-dashboard" tabindex="0">
+          <div>
+            <h3>ما يحتاج إلى متابعة اليوم</h3>
+            <p>الأعمال المفتوحة، والأعمال الوقائية المتأخرة، والبلاغات المؤثرة على الأمن الصناعي، ونقص المخزون، في شاشة واحدة مع أهم المؤشرات لآخر 90 يوماً.</p>
+            <ul><li>متوسط الوقت بين الأعطال ومتوسط وقت الإصلاح والإتاحية والالتزام بالخطة</li><li>روابط مباشرة لكل بند يحتاج إلى إجراء</li></ul>
+          </div>
+          <figure class="frame"><img src="../assets/img/ar-dashboard.webp" alt="لوحة المتابعة: ما يحتاج إلى متابعة اليوم" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="tour-panel" id="panel-workorders" role="tabpanel" aria-labelledby="tab-workorders" tabindex="0">
+          <div>
+            <h3>الأعمال الوقائية والتصحيحية في قائمة واحدة</h3>
+            <p>كل أمر عمل مرتبط بالأصل وتاريخ الاستحقاق والفني المسؤول، ويمكن تحديث حالته من القائمة مباشرة.</p>
+            <ul><li>التصفية حسب النوع والحالة</li><li>تمييز الأعمال المتأخرة تلقائياً</li></ul>
+          </div>
+          <figure class="frame"><img src="../assets/img/ar-workorders.webp" alt="أوامر العمل: الأعمال الوقائية والتصحيحية في قائمة واحدة" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="tour-panel" id="panel-calendar" role="tabpanel" aria-labelledby="tab-calendar" tabindex="0">
+          <div>
+            <h3>روزنامة شهرية بالأعمال المخططة</h3>
+            <p>الأعمال الوقائية الناتجة عن خطط الصيانة، ملوّنة حسب حالتها، ليوازن المخطط أعمال الشهر بنظرة واحدة.</p>
+            <ul><li>تذكير قبل كل موعد استحقاق</li><li>فتح أمر العمل بنقرة واحدة</li></ul>
+          </div>
+          <figure class="frame"><img src="../assets/img/ar-calendar.webp" alt="روزنامة الصيانة: روزنامة شهرية بالأعمال المخططة" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="tour-panel" id="panel-ticketform" role="tabpanel" aria-labelledby="tab-ticketform" tabindex="0">
+          <div>
+            <h3>كل بيانات العطل من البلاغ حتى التسليم</h3>
+            <p>بيانات البلاغ واستلامه والإصلاح في نموذج واحد، بما فيها التأثير على الأمن الصناعي ونسبة الأولوية.</p>
+            <ul><li>نسبة أولوية 25 أو 50 أو 75 أو 100 بالمئة</li><li>حساب زمن الاستجابة تلقائياً</li></ul>
+          </div>
+          <figure class="frame"><img src="../assets/img/ar-ticketform.webp" alt="بلاغ عطل: كل بيانات العطل من البلاغ حتى التسليم" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="tour-panel" id="panel-analysis" role="tabpanel" aria-labelledby="tab-analysis" tabindex="0">
+          <div>
+            <h3>مصادر الأعطال ومعدل تكرارها</h3>
+            <p>تحليل البلاغات حسب القسم والحالة والأولوية والفني، مع المعدات التي تتكرر أعطالها.</p>
+            <ul><li>متوسط زمن الاستجابة</li><li>نسبة البلاغات المؤثرة على الأمن الصناعي</li></ul>
+          </div>
+          <figure class="frame"><img src="../assets/img/ar-analysis.webp" alt="تحليل البلاغات: مصادر الأعطال ومعدل تكرارها" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="tour-panel" id="panel-perms" role="tabpanel" aria-labelledby="tab-perms" tabindex="0">
+          <div>
+            <h3>صلاحيات حتى مستوى كل إجراء</h3>
+            <p>أدوار لمجموعات المستخدمين، وصلاحيات خاصة لمستخدمين بأسمائهم، ويتحقق منها الخادم.</p>
+            <ul><li>العرض والإضافة والتعديل والحذف لكل وحدة</li><li>سجل لكل تعديل</li></ul>
+          </div>
+          <figure class="frame"><img src="../assets/img/ar-perms.webp" alt="الصلاحيات: صلاحيات حتى مستوى كل إجراء" width="2000" height="1250" loading="lazy" decoding="async"></figure>
+        </div>
+    </div>
+  </section>
+
+  <section id="modules" aria-labelledby="modules-title">
     <div class="wrap">
       <div class="sec-head">
         <h2 id="modules-title">مصمَّم وفق دورة الصيانة</h2>
@@ -172,22 +208,7 @@
     </div>
   </section>
 
-  <section class="demo-band" id="demo" aria-labelledby="demo-title">
-    <div class="wrap">
-      <div>
-        <h2 id="demo-title">شاهد النظام يعمل قبل الاجتماع</h2>
-        <p>يعمل العرض التجريبي بالكامل داخل متصفحك ببيانات نموذجية لمحطة افتراضية. لا تُرسَل أي بيانات إلى أي جهة، ويمكنك إعادة ضبطه في أي وقت.</p>
-        <ul>
-          <li>سجّل بلاغ عطل وتابعه حتى إغلاقه</li>
-          <li>راجع روزنامة الصيانة الوقائية الشهرية</li>
-          <li>بدّل بين الأدوار لترى ما يُسمح لكل مستخدم به</li>
-        </ul>
-      </div>
-      <a class="btn btn-safety" href="demo.html">افتح العرض التجريبي</a>
-    </div>
-  </section>
-
-  <section id="permissions" aria-labelledby="perm-title">
+  <section class="alt" id="permissions" aria-labelledby="perm-title">
     <div class="wrap split">
       <div class="sec-head" style="margin-bottom:0">
         <h2 id="perm-title">كل مستخدم يرى وينفّذ ما تسمح به فقط</h2>
@@ -216,8 +237,7 @@
     </div>
   </section>
 
-  <span id="license-ar"></span>
-  <section class="alt" id="licensing" aria-labelledby="lic-title">
+  <section id="licensing" aria-labelledby="lic-title">
     <div class="wrap">
       <div class="sec-head">
         <h2 id="lic-title">الترخيص والتحديثات</h2>
@@ -247,20 +267,38 @@
     </div>
   </section>
 
-  <section id="platforms" aria-labelledby="plat-title">
+  <section class="demo-band" id="demo" aria-labelledby="demo-title">
     <div class="wrap">
-      <div class="sec-head">
-        <h2 id="plat-title">نظام واحد على كل جهاز يستخدمه فريقك</h2>
+      <div>
+        <h2 id="demo-title">شاهد النظام يعمل قبل الاجتماع</h2>
+        <p>يعمل العرض التجريبي بالكامل داخل متصفحك ببيانات نموذجية لمحطة افتراضية. لا تُرسَل أي بيانات إلى أي جهة، ويمكنك إعادة ضبطه في أي وقت.</p>
+        <ul>
+          <li>سجّل بلاغ عطل وتابعه حتى إغلاقه</li>
+          <li>راجع روزنامة الصيانة الوقائية الشهرية</li>
+          <li>بدّل بين الأدوار لترى ما يُسمح لكل مستخدم به</li>
+        </ul>
       </div>
-      <ul class="platforms">
-        <li><h3>سطح مكتب ويندوز</h3><p>يُثبَّت على الخادم وأجهزة المكاتب، مع نسخ احتياطي محلي مجدول.</p></li>
-        <li><h3>المتصفح</h3><p>تفتح أجهزة الشبكة الأخرى النظام من المتصفح دون أي تثبيت.</p></li>
-        <li><h3>هاتف أندرويد</h3><p>يستلم الفنيون أوامر العمل، وينفّذون جولات التفتيش، ويقرؤون بطاقات الأصول، حتى دون اتصال.</p></li>
-      </ul>
+      <a class="btn btn-safety" href="demo.html">افتح العرض التجريبي</a>
     </div>
   </section>
 
-  <span id="contact-ar"></span>
+  <section class="alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">أسئلة يطرحها العملاء عادةً</h2>
+      </div>
+      <div class="faq">
+        <details><summary>هل يحتاج <span dir="ltr">Lean CMMS</span> إلى اتصال بالإنترنت؟</summary><p>لا. يعمل النظام على خادم داخل شبكة شركتك، ويُتحقق من الترخيص دون اتصال بالإنترنت. ولا يلزم الاتصال إلا لتنبيهات البريد الإلكتروني وواتساب الاختيارية.</p></details>
+        <details><summary>أين تُحفظ بياناتنا، ومن يملكها؟</summary><p>تُحفظ بياناتكم في قاعدة بيانات على خادمكم، وتبقى ملكاً لكم. ويمكن الاحتفاظ بالنسخ الاحتياطية المجدولة محلياً أو على وحدة تخزين خارجية.</p></details>
+        <details><summary>هل يمكن للمتحدثين بالعربية والإنجليزية العمل عليه معاً؟</summary><p>نعم. يستطيع كل مستخدم تبديل لغة الواجهة بين العربية والإنجليزية في أي وقت، وتبقى السجلات المُدخلة بأي من اللغتين متاحة للجميع.</p></details>
+        <details><summary>هل يناسب الفنيين في الموقع؟</summary><p>نعم. يتيح تطبيق أندرويد للفنيين استلام أوامر العمل، وتنفيذ جولات التفتيش، وفتح سجلات الأصول من رموز QR، حتى دون اتصال.</p></details>
+        <details><summary>هل يمكن ربطه بنظام ERP لدينا؟</summary><p>نعم. يوفّر <span dir="ltr">Lean CMMS</span> واجهة برمجية REST موثّقة وإشعارات آلية، لتبادل بيانات المشتريات والتكاليف والأصول مع أنظمة ERP وغيرها.</p></details>
+        <details><summary>كيف تصل التحديثات؟</summary><p>تصل التحديثات في صورة حزم صغيرة موقَّعة، يطبّقها مدير النظام من مركز التحديثات دون إعادة التثبيت، ويمكن التراجع عن أي تحديث.</p></details>
+        <details><summary>كيف يُحدَّد السعر؟</summary><p>يتحدد السعر وفق الوحدات التي تحتاج إليها شركتك وعدد المستخدمين النشطين، ويُتفق عليه بعد عرض تقديمي على بيانات مشابهة لبياناتكم.</p></details>
+      </div>
+    </div>
+  </section>
+
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap contact-grid">
       <div>
@@ -291,8 +329,22 @@
 
 <footer class="site-foot">
   <div class="wrap">
-    <span><span dir="ltr">Lean CMMS</span>. م. حسن علي حسن، مصر.</span>
-    <span><a href="../en/index.html" data-set-lang="en" lang="en" hreflang="en">English version</a> &nbsp; <a href="demo.html">العرض التجريبي</a></span>
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top"><img src="../assets/logo.svg" alt="" width="30" height="30"> <span dir="ltr">Lean CMMS</span></a>
+        <p>نظام لإدارة الصيانة والأصول في المنشآت الصناعية، صمّمه مهندس ميكانيكا يعمل في مجال الصيانة الصناعية.</p>
+      </div>
+      <nav aria-labelledby="f-prod"><h2 id="f-prod">المنتج</h2><ul>
+        <li><a href="#tour">جولة في البرنامج</a></li><li><a href="#modules">الوحدات</a></li><li><a href="demo.html">العرض التجريبي</a></li><li><a href="#licensing">الترخيص</a></li><li><a href="#faq">الأسئلة الشائعة</a></li></ul></nav>
+      <div><h2>التواصل</h2><ul>
+        <li><a href="https://wa.me/201012510062" rel="noopener" target="_blank">واتساب: <span dir="ltr">+20 101 251 0062</span></a></li>
+        <li><a href="mailto:hassan.ali.hassan1994@outlook.com">البريد الإلكتروني</a></li>
+        <li><a href="#contact">احجز موعداً</a></li></ul></div>
+      <div><h2>اللغة</h2><ul>
+        <li><a href="../en/index.html" data-set-lang="en" lang="en" hreflang="en">English</a></li>
+        <li><a href="../ar/index.html" data-set-lang="ar" lang="ar" hreflang="ar" aria-current="page">العربية</a></li></ul></div>
+    </div>
+    <div class="foot-base"><span><span dir="ltr">Lean CMMS</span>. م. حسن علي حسن، مصر.</span></div>
   </div>
 </footer>
 </body>
