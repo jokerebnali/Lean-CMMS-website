@@ -10,8 +10,15 @@
 <link rel="alternate" hreflang="ar" href="../ar/index.html">
 <link rel="alternate" hreflang="en" href="index.html">
 <meta property="og:title" content="Lean CMMS">
-<meta property="og:description" content="Maintenance and asset management in Arabic and English, on Windows, the web and mobile.">
+<meta property="og:description" content="Assets, preventive maintenance, breakdowns, spare parts, procurement and KPIs in one maintenance system, in Arabic and English. Runs on your own server.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://lean-cmms-website.jokerebnali.workers.dev/en/">
+<meta property="og:site_name" content="Lean CMMS">
+<meta property="og:image" content="https://lean-cmms-website.jokerebnali.workers.dev/assets/video/lean-cmms-promo-en-poster.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://lean-cmms-website.jokerebnali.workers.dev/en/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -27,6 +34,7 @@
     <a class="brand" href="#top" aria-label="Lean CMMS, back to top"><img src="../assets/logo.svg" alt="" width="30" height="30"> <span dir="ltr">Lean CMMS</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="nav" aria-label="Main">
+      <a href="#whats-new">What's new</a>
       <a href="#tour">Product tour</a>
       <a href="#modules">Modules</a>
       <a href="#video">Video</a>
@@ -89,6 +97,29 @@
     </div>
   </section>
 
+  <section class="alt" id="whats-new" aria-labelledby="new-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="new-title">What's new in Lean CMMS</h2>
+        <p>Capabilities added in recent releases, up to version 2.8. Existing customers receive them as update packages, without reinstalling the system.</p>
+      </div>
+      <ul class="platforms new-list" aria-label="New capabilities">
+        <li><h3>Complete equipment history</h3><p>Every preventive task, work order, breakdown, spare part and purchase for an asset on one timeline, with cost and failure summaries, exportable to PDF and CSV.</p></li>
+        <li><h3>Risk-based priority</h3><p>Breakdown reports and maintenance requests are prioritised with a 5&times;5 risk assessment matrix covering people, asset, environment, reputation and production. The matrix can follow your company standard.</p></li>
+        <li><h3>Planning board and Gantt chart</h3><p>Move work orders across the week by drag and drop or by keyboard, check each technician's load, and review the plan as a Gantt chart.</p></li>
+        <li><h3>Field work without a connection</h3><p>Technicians complete their assigned tasks offline, including failure codes and meter readings. The work synchronises automatically, without duplicates, when the connection returns.</p></li>
+        <li><h3>Controlled procurement</h3><p>Requests for quotation with side-by-side comparison, three-way matching of purchase order, goods receipt and supplier invoice, supplier performance scorecards, and currency, tax and GL account on every order.</p></li>
+        <li><h3>Connection to any ERP</h3><p>Ready mappings for Odoo, SAP and other systems, a scoped write API, outgoing events with automatic retry, scheduled CSV and Excel exchange, and Power BI and Excel reporting.</p></li>
+        <li><h3>Reliability and asset health</h3><p>A health index from 0 to 100 for each asset with the reasons behind it, ISO&nbsp;14224 failure coding, root cause analysis of repeated failures, and ISO&nbsp;55001 evidence.</p></li>
+        <li><h3>Stronger security</h3><p>Two-factor sign-in with an authenticator app, a digitally signed audit export that can be verified independently, and an escalation matrix for overdue work.</p></li>
+        <li><h3>Fault reporting by QR code</h3><p>Staff scan the label on an equipment item to report a fault without a user account. Every request is reviewed and assessed before it becomes work. Disabled until the administrator enables it.</p></li>
+        <li><h3>Skills, certificates and tools</h3><p>A technician certificate matrix that warns or blocks when a certificate expires, a tool crib that refuses tools with expired calibration, and comments with mentions and photos on every job.</p></li>
+        <li><h3>Stores you can trust</h3><p>QR labels for spare parts and shelves with scan-to-issue, a complete stock movement history, grouped reorder requests per supplier, and warranty claims.</p></li>
+        <li><h3>Updates from a single file</h3><p>The administrator uploads one signed update package in the Update Center. The server is backed up first, and every open screen is notified as soon as the update is ready.</p></li>
+      </ul>
+    </div>
+  </section>
+
   <section id="problem" aria-labelledby="problem-title">
     <div class="wrap">
       <div class="sec-head">
@@ -145,7 +176,7 @@
           <div>
             <h3>Every field of a breakdown, from report to handover</h3>
             <p>The report, its receipt and the repair are recorded in one form, including safety impact and priority.</p>
-            <ul><li>Priority of 25, 50, 75 or 100 percent</li><li>Response time calculated automatically</li></ul>
+            <ul><li>Priority from a 5&times;5 risk assessment matrix</li><li>Response time calculated automatically</li></ul>
           </div>
           <figure class="frame"><img src="../assets/img/en-ticketform.webp" alt="Breakdown report: Every field of a breakdown, from report to handover" width="2000" height="1250" loading="lazy" decoding="async"></figure>
         </div>
@@ -183,6 +214,7 @@
             <li>Installation date, condition and expected service life</li>
             <li>QR tag for each asset, opened from a phone</li>
             <li>Site plans with equipment positions</li>
+            <li>Complete history of every asset on one timeline</li>
           </ul>
         </li>
         <li>
@@ -193,6 +225,7 @@
             <li>Monthly calendar of planned work</li>
             <li>Reminders before each due date</li>
             <li>Assignment by trade and weekly capacity</li>
+            <li>Planning board with drag and drop and a Gantt chart</li>
           </ul>
         </li>
         <li>
@@ -203,6 +236,7 @@
             <li>Breakdown reports with priority and safety impact</li>
             <li>Work permits and isolation (PTW and LOTO)</li>
             <li>Spare parts issued against each job</li>
+            <li>Offline task completion for technicians</li>
           </ul>
         </li>
         <li>
@@ -213,14 +247,15 @@
             <li>Breakdown analysis by department, priority and technician</li>
             <li>Root cause records and RCM/FMEA studies</li>
             <li>Maintenance cost per asset and cost centre</li>
+            <li>Asset health index and KPI targets with trends</li>
           </ul>
         </li>
       </ol>
 
       <ul class="platforms" style="margin-top:56px" aria-label="Additional modules">
-        <li><h3>Stores and purchasing</h3><p>Stock levels with low-stock alerts, reservations against work orders, cycle counts, and a purchase request cycle with approvals.</p></li>
+        <li><h3>Stores and purchasing</h3><p>Stock levels with low-stock alerts, reservations against work orders, cycle counts, a purchase request cycle with approvals, requests for quotation, three-way invoice matching and supplier scorecards.</p></li>
         <li><h3>Safety and quality</h3><p>Safety checklists, incident and violation records, management of change (MOC) with staged approvals, and instrument calibration.</p></li>
-        <li><h3>Integration</h3><p>A documented REST API for ERP systems, webhooks, energy meter readings, and single sign-on through your identity provider.</p></li>
+        <li><h3>Integration</h3><p>A documented REST API with ready mappings for Odoo and SAP, CSV and Excel exchange, Power BI reporting, Microsoft Teams notifications, and single sign-on through your identity provider.</p></li>
       </ul>
     </div>
   </section>
@@ -309,7 +344,7 @@
         <details><summary>Where is our data stored, and who owns it?</summary><p>Your data is stored in a database on your own server and remains your property. Scheduled backups can be kept locally or on an external drive.</p></details>
         <details><summary>Can Arabic and English speakers use it together?</summary><p>Yes. Each user can switch the interface between Arabic and English at any time, and records entered in either language remain readable to everyone.</p></details>
         <details><summary>Does it work for technicians in the field?</summary><p>Yes. The Android application lets technicians receive work orders, complete inspection rounds and open asset records from their QR tags, including while offline.</p></details>
-        <details><summary>Can it connect to our ERP system?</summary><p>Yes. Lean CMMS provides a documented REST API and outgoing notifications, so purchasing, cost and asset data can be exchanged with ERP and other systems.</p></details>
+        <details><summary>Can it connect to our ERP system?</summary><p>Yes. Lean CMMS provides a documented REST API, outgoing events with automatic retry, ready field mappings for Odoo and SAP, and scheduled CSV and Excel exchange, so purchasing, cost and asset data can be shared with any ERP system.</p></details>
         <details><summary>How are updates delivered?</summary><p>Updates arrive as small signed packages that the administrator applies from the Update Center, without reinstalling the system. Each update can be reversed.</p></details>
         <details><summary>How is the price determined?</summary><p>The price depends on the modules your company needs and the number of active users. It is agreed after a presentation on data similar to yours.</p></details>
       </div>
@@ -352,7 +387,7 @@
         <p>A maintenance and asset management system for industrial facilities, designed by a mechanical engineer working in industrial maintenance.</p>
       </div>
       <nav aria-labelledby="f-prod"><h2 id="f-prod">Product</h2><ul>
-        <li><a href="#tour">Product tour</a></li><li><a href="#modules">Modules</a></li><li><a href="demo.html">Live demo</a></li><li><a href="#licensing">Licensing</a></li><li><a href="#faq">Questions</a></li></ul></nav>
+        <li><a href="#whats-new">What's new</a></li><li><a href="#tour">Product tour</a></li><li><a href="#modules">Modules</a></li><li><a href="demo.html">Live demo</a></li><li><a href="#licensing">Licensing</a></li><li><a href="#faq">Questions</a></li></ul></nav>
       <div><h2>Contact</h2><ul>
         <li><a href="https://wa.me/201012510062" rel="noopener" target="_blank">WhatsApp: <span dir="ltr">+20 101 251 0062</span></a></li>
         <li><a href="mailto:hassan.ali.hassan1994@outlook.com">Email</a></li>
