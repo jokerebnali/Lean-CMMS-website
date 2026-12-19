@@ -238,7 +238,7 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 520px; font-si
 /* Platforms */
 .platforms { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 0; padding: 0; list-style: none; }
 .platforms li { border-top: 3px solid var(--navy); padding-top: 16px; }
-.platforms h3 { margin: 0 0 6px; color: var(--navy); font-size: 1.1rem; }
+.platforms h3, .platforms h4 { margin: 0 0 6px; color: var(--navy); font-size: 1.1rem; }
 .platforms p { margin: 0; color: var(--muted); }
 @media (max-width: 760px) { .platforms { grid-template-columns: 1fr; } }
 
@@ -286,3 +286,11 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 520px; font-si
 .promo-frame video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--navy); border-radius: var(--radius-m); box-shadow: 0 24px 48px -24px rgba(20,32,58,.55); }
 .promo-frame figcaption { margin-top: 10px; font-size: .92rem; color: var(--muted); }
 .promo + span + section { padding-top: 24px; }
+
+/* What's new groups */
+.new-group { margin: 48px 0 20px; font-size: 1.25rem; color: var(--navy); }
+.sec-head + .new-group { margin-top: 0; }
+.new-older { margin-top: 48px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.new-older summary { cursor: pointer; padding: 18px 0; font-weight: 600; font-size: 1.1rem; color: var(--navy); }
+.new-older[open] summary { margin-bottom: 12px; }
+.new-older > ul { padding-bottom: 28px; }
