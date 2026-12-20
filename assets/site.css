@@ -294,3 +294,4 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 520px; font-si
 .new-older summary { cursor: pointer; padding: 18px 0; font-weight: 600; font-size: 1.1rem; color: var(--navy); }
 .new-older[open] summary { margin-bottom: 12px; }
 .new-older > ul { padding-bottom: 28px; }
+.new-older + .new-older { margin-top: 0; border-top: 0; }

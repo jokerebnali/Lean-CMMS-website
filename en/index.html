@@ -101,8 +101,26 @@
     <div class="wrap">
       <div class="sec-head">
         <h2 id="new-title">What's new in Lean CMMS</h2>
-        <p>Version 3.4 adds criticality assessment and reliability-centred maintenance tools. Existing customers receive every release below as an update package, without reinstalling the system.</p>
+        <p>Version 3.5 makes daily work easier for every user, from the first installation to the technician in the field. Each release is delivered as an installer that keeps your data and licence.</p>
       </div>
+      <h3 class="new-group" id="new-35">New in version 3.5</h3>
+      <ul class="platforms new-list" aria-labelledby="new-35">
+        <li><h4>Ready in minutes</h4><p>A setup wizard guides a new installation step by step, and each user sees only the screens that belong to their role, so the system stays simple for everyone.</p></li>
+        <li><h4>A clear day for every technician</h4><p>My Tasks shows each work order with its equipment and steps, and keeps working without a network connection until the technician is back in range.</p></li>
+        <li><h4>PM checklists that act on findings</h4><p>Each checklist item is marked OK, Not OK or Not applicable, with a note. A Not OK item opens a maintenance ticket at once, linked to the equipment and its PM plan, even offline.</p></li>
+        <li><h4>The annual PM plan you already use</h4><p>A yearly grid of equipment against the real calendar weeks of the chosen year, grouped by location, printable and exportable to Excel. Existing PM plans can be imported from Excel.</p></li>
+        <li><h4>Intervals that match the manufacturer</h4><p>Preventive tasks can repeat monthly, every 15 or 18 months, or every two to five years, and a report lists every failed checklist item for follow-up.</p></li>
+        <li><h4>Planning in one screen</h4><p>Work orders and the PM planner sit side by side, and an approved maintenance request becomes a work order in a single step.</p></li>
+        <li><h4>Smarter Excel import</h4><p>Ambiguous dates and Arabic month names are recognised, columns such as Area are matched to the right field, and every file is previewed before anything is saved.</p></li>
+        <li><h4>Records you can trust</h4><p>Inspection templates keep their versions, so editing a checklist never changes past results, and each equipment item has a printable datasheet.</p></li>
+        <li><h4>Safe for daily operation</h4><p>Backup files are checked before a restore, the server restarts itself safely if memory runs low, and each site can work in its own time zone.</p></li>
+      </ul>
+      <h3 class="new-group" id="new-341">Version 3.4.1: safer, more accessible</h3>
+      <ul class="platforms new-list" aria-labelledby="new-341">
+        <li><h4>Several users, one record</h4><p>When two people edit the same record, their changes are merged field by field, and any real conflict is shown clearly so nothing is overwritten without notice.</p></li>
+        <li><h4>Accessible to every user</h4><p>More than 50 screens were reviewed for keyboard use and screen readers, with clearer labels, focus order and contrast.</p></li>
+        <li><h4>Health of the server at a glance</h4><p>The administrator sees memory use with early warnings, every save is confirmed only after it reaches the disk, and security libraries are up to date.</p></li>
+      </ul>
       <h3 class="new-group" id="new-34">New in version 3.4</h3>
       <ul class="platforms new-list" aria-labelledby="new-34">
         <li><h4>Equipment criticality A, B and C</h4><p>Each asset is scored on weighted criteria such as safety, environment, production, cost and spare availability, and classed A, B or C. The method follows NORSOK Z-008 and SAE JA1011, and every weight and band can be set to your company standard, with the source of each rating shown.</p></li>
@@ -115,8 +133,9 @@
         <li><h4>A complete English interface</h4><p>Every screen, list, dialog, report and PDF is available in professional English as well as Arabic. Data entered by users, such as equipment names, is shown as entered.</p></li>
         <li><h4>User manual in Arabic and English</h4><p>A full illustrated user manual in both languages opens from the Help button inside the system, and screens that offered the same function in two places have been merged into one.</p></li>
       </ul>
-      <h3 class="new-group" id="new-33">Added in versions 2.9 to 3.3</h3>
-      <ul class="platforms new-list" aria-labelledby="new-33">
+      <details class="new-older">
+        <summary>Versions 2.9 to 3.3</summary>
+        <ul class="platforms new-list">
         <li><h4>Multiple stores and stock valuation</h4><p>Several stores per site with transfers between them, weighted average cost, minimum and maximum levels with reorder quantity and lead time, and alternative parts with manufacturer part numbers.</p></li>
         <li><h4>Multi-line purchase orders</h4><p>One purchase order with many lines, receipt and three-way matching per line, and a supplier portal where suppliers answer requests for quotation through a secure link that expires.</p></li>
         <li><h4>Serials, lots and repairable parts</h4><p>Serial and lot numbers recorded on every movement, and repairable parts tracked through removal, repair and return to stock.</p></li>
@@ -126,7 +145,8 @@
         <li><h4>Linear assets and offline maps</h4><p>Pipelines and lines measured in kilometres with segments and inspection points, and a geographic site map that runs on map files stored on your server, without internet.</p></li>
         <li><h4>Repair or replace</h4><p>Life cycle cost, Weibull analysis and equivalent annual cost to show when replacing an asset costs less than continuing to repair it.</p></li>
         <li><h4>Enterprise ready</h4><p>Import templates for data from Maximo, SAP PM, Fiix, UpKeep or spreadsheets, sign-in through LDAP with SCIM user provisioning, requests received by email, SMS alerts and calendar feeds.</p></li>
-      </ul>
+        </ul>
+      </details>
       <details class="new-older">
         <summary>Earlier additions, versions 2.2 to 2.8</summary>
         <ul class="platforms new-list">
@@ -374,7 +394,8 @@
         <details><summary>Does it work for technicians in the field?</summary><p>Yes. The Android application lets technicians receive work orders, complete inspection rounds and open asset records from their QR tags, including while offline.</p></details>
         <details><summary>Can it connect to our ERP system?</summary><p>Yes. Lean CMMS provides a documented REST API, outgoing events with automatic retry, ready field mappings for Odoo and SAP, and scheduled CSV and Excel exchange, so purchasing, cost and asset data can be shared with any ERP system.</p></details>
         <details><summary>Can it handle a large site?</summary><p>Yes. Lean CMMS has been tested with 10,000 assets and 100,000 work orders, with sign-in in under two seconds. It runs on SQLite by default, and larger sites can choose PostgreSQL.</p></details>
-        <details><summary>How are updates delivered?</summary><p>Updates arrive as small signed packages that the administrator applies from the Update Center, without reinstalling the system. Each update can be reversed.</p></details>
+        <details><summary>Is it easy for new users?</summary><p>Yes. A setup wizard guides the first installation, each user sees only the screens that belong to their role, every screen works with the keyboard and screen readers, and a full user manual in Arabic and English opens from the Help button.</p></details>
+        <details><summary>How are updates delivered?</summary><p>Each release comes as an installer that upgrades the system in place and keeps your data and licence. Smaller updates can also be applied as signed packages from the Update Center, and each one can be reversed.</p></details>
         <details><summary>How is the price determined?</summary><p>The price depends on the modules your company needs and the number of active users. It is agreed after a presentation on data similar to yours.</p></details>
       </div>
     </div>
